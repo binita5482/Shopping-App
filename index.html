@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping App</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav>
+    <a href="/"><img src="images/social.png" width="45"> </a>
+    <div class="country">
+      <img src="images/location.png" height="20">
+      <div>
+        <p>Deliver to</p>
+        <h3>Nepal</h3>
+      </div>
+    </div>
+    
+    <div class="search">
+      <div class="search-category">
+        <p>All</p>
+        <img src="images/down.png" height="14">
+      </div>
+      <input type="text" class="search-input" placeholder="Search">
+      <div><img src="images/search.png" class="search-icon"></div>
+    </div>
+
+    <div class="language">
+        <img src="images/country flag.webp" width="25px">
+        <p>En</p>
+        <img src="images/down.png" width="8px">
+    </div>
+
+    <div class="nav-text">
+      <p><a href="/sign-up-form.html">Hello, sign in</a> </p>
+      <h1>Account & Lists <img src="images/down.png" width="10px"></h1>
+    </div>
+    
+    <div class="nav-text">
+      <p>Returns</p>
+      <h1> & Orders</h1>
+    </div>
+
+    <a href="" class="nav-cart">
+      <img src="images/shopping-cart.png" width="35px">
+      <h3>Cart</h3>
+    </a>
+  </nav>
+
+  <div class="bottom-nav">
+    <p class="menu"><img src="images/menu.png" width="25px" id="menu-btn">All</p>
+    <div class="bottom-nav-titles">  
+      <p>Today's Deal</p>
+      <p>Holiday Deals</p>
+      <p>Best Sellers <a href=""></a></p>
+      <p>Gift Shop</p>
+      <p>Groceries</p>
+      <p>Sports & Outdoors</p>
+    </div>
+
+    <div class="hidden-menu-container"  id="hidden-menu-container">
+      <div id="hidden-menu" class="hidden-menu">
+        <p id="close"><img src="images/close.png" width="20px"></p>
+        <h1><img src="images/people.png" width="30px"><a href="/sign-up-form.html">Hello, sign in</a></h1>
+        <div class="shop-dep-menu">
+          <h2>Shop by department</h2>
+          <p>Electronics<img src="images/right.png" height="14px"></p>
+          <p>Computers<img src="images/right.png" height="14px"></p>
+          <p>Smart Home<img src="images/right.png" height="14px"></p>
+          <p>Arts & Crafts <img src="images/right.png" height="14px"></p>
+          <p>Beauty & personal care<img src="images/right.png" height="14px"></p>
+        </div>     
+        <div class="settings-menu">
+          <h2>Help & Settings</h2>
+          <p>Your Account</p>
+          <p>languages</p>
+          <p>Customer Service</p>
+        </div> 
+      </div>    
+    </div>  
+
+  </div>
+
+  <div class="box">
+    <div class="box-column">
+      <div class="box-column-heading">
+        <h2>Home Needs</h2>
+        <a href="/furniture.html"><img src="images/right.png" width="34px"></a>
+      </div>
+      <div class="box-column-content">
+        <span><img src="images/furniture.jpg"><p>furniture</p></span>       
+        <span><img src="images/King Design.jpg"><p>Beds</p></span>
+      </div>      
+    </div>
+
+    <div class="box-column">
+      <div class="box-column-heading">
+        <h2>Holiday Discounts</h2>
+        <a href="/holiday.html"><img src="images/right.png" width="34px"></a>
+      </div>
+      <div class="box-column-content">
+        <span><img src="images/headphones.jpg"><p>Headphones</p></span>       
+        <span><img src="images/shoes.jpg"><p>Shoes</p> </span> 
+      </div> 
+    </div>
+
+    <div class="box-column">
+      <div class="box-column-heading">
+        <h2>Step in style</h2>
+        <a href="/clothes.html"><img src="images/right.png" width="34px"></a>
+      </div>
+      <div class="box-column-content">
+        <span><img src="images/men-clothes.jpg"><p>men's clothing</p></span>       
+        <span><img src="images/womens-clothes.jpg"><p>women's clothing</p> </span> 
+      </div> 
+    </div>
+
+    <div class="box-column">
+      <div class="box-column-heading">
+        <h2>Shop new suvs</h2>
+        <a href="/"><img src="images/right.png" width="34px"></a>
+      </div>
+      <div class="box-column-content">
+        <span><img src="images/suvs.jpg"><p>under $50,000</p></span>       
+        <span><img src="images/suvs1.jpg"><p>under $60,000</p></span> 
+      </div> 
+    </div>
+  </div>
+
+  <div>
+    <h2 class="best-seller-heading">Best Seller</h2>
+    <div class="product-slider">    
+      <button id="prev-btn"><img src="images/left.png"></button>
+      <div class="products" id="products">
+      <img src="images/furniture4.jpg">
+      <img src="images/computer2.jpg">
+      <img src="images/furniture.jpg">
+      <img src="images/products1.jpg">
+      <img src="images/produts3.jpg">
+      <img src="images/products4.jpg">
+      <img src="images/products5.jpg">
+      <img src="images/headphones.jpg">
+      <img src="images/shoes.jpg">
+      <img src="images/engin_akyurt-laptop-2425303.jpg">
+      <img src="images/furniture.jpg">
+    </div>
+    <button id="next-btn"><img src="images/right.png"></button>
+  </div>
+
+  <div class="box-column">
+    <h2>Computer & laptop</h2>
+    <div class="com-img">
+      <img src="images/computer1.jpg">
+      <img src="images/computer2.jpg">
+      <img src="images/computer3.jpg">
+    </div>    
+  </div>
+
+  <footer>
+    <a href="/">home</a>
+    <a href="/">about us</a>
+    <a href="/">customer service</a>
+    <p> <img src="images/social.png" width="20px"> &copy;<span id="year"></span></p>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>

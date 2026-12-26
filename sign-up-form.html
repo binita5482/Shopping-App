@@ -1,0 +1,113 @@
+<DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>sign-up form</title>
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    body{
+      background-color: rgb(190, 215, 198)
+    }
+    .form-container{
+      display: flex;
+      flex-direction: column;
+      width: 60%;
+      height: 60%;
+      margin: 8% 14%;
+      align-items: center;
+      border: 3px solid;
+      gap: 20px;
+      padding: 10px;
+    }
+    form{
+      display: flex;
+      flex-direction: column;
+      width: 40%;
+      gap: 40px;
+      padding: 10px;
+    }
+    input{
+      font-size: 1.4rem;
+      height: 40px;
+      padding: 4px;
+    }
+    button{
+      font-size: 1.4rem;  
+      border-radius: 10px;
+      border: none;
+      height: 40px;
+      padding: 4px;
+      background-color: rgb(160, 44, 44);
+      color: rgb(231, 231, 231);
+      cursor: pointer;
+    }
+    button:hover{
+      border: 3px solid black;
+    }
+
+    @media(max-width:700px){
+      .form-container{
+        width: 80%;   
+        margin: 5% 5px;
+        gap: 5px;
+      }
+      form{
+        width: 100%;
+      }
+      h1{
+        font-size: 20px;
+        margin: 10px;
+      }
+      input, button{
+        height: 30px;
+      }    
+    }
+
+  </style>
+</head>
+<body>
+  
+  <div class="form-container" id="form-container">
+    <img src="images/social.png" width="50px">
+    <h1>Create Account</h1>
+    <form id="form">
+      <input type="text" placeholder="uesrname" id="uesrname" required>
+      <input type="email" placeholder="Email" id="Email" required>
+      <input type="password" placeholder="password" id="password" required>
+      <button id="sign-in" type="submit">Continue</button>
+    </form>
+  </div>
+
+  <script>
+    const formContainer = document.getElementById("form-container");
+    const form = document.getElementById("form"); 
+    let userName = document.getElementById("uesrname"); 
+    let password = document.getElementById("password");  
+    let email = document.getElementById("Email");  
+    const signInBtn = document.getElementById("sign-in");
+
+   
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+    })
+    
+    signInBtn.addEventListener("click", ()=>{
+
+      console.log(userName.value, email.value, password.value)
+
+      if(userName.value === "" || email.value === "" || password.value === ""){
+        window.alert("please fill the form first")
+      }
+      else{  
+        formContainer.style.display = "none"
+        alert("sign up sucessfully")  
+      }
+    })   
+  </script>
+</body>
+</html>

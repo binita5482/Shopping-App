@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>clothes</title>
+
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body{
+      color: black;
+      background-color: rgb(222, 222, 222);
+    }
+    .container{
+      display: flex;
+      flex-direction: column;
+      width: 95%;
+      max-width: 100%;
+    }
+    .products{
+      display: flex;
+      background-color: rgb(157, 202, 193);
+      margin: 20px 40px;
+      width: 70%;
+      padding: 10px;
+    }
+    .product-info{
+      font-size: 1.2rem;
+      margin-left: 50px;
+    }
+    .product-info h3{
+      margin: 10px 0;
+    }
+    ul{
+      margin: 10px;
+      padding: 10px;
+    }
+    img{
+      width: 400px;
+      height: 400px;
+      padding: 5px;
+      margin: 10px;
+    }
+    .product-info button{
+      width: 20%;
+      font-size: 1.3rem;
+      border: none;
+      background-color: rgb(168, 78, 78);
+      border-radius: 10px;
+      color: white;
+      cursor: pointer;
+      margin: 50px;
+      padding: 4px;
+    }
+
+    @media(max-width: 700px){
+      .products{
+        display: flex;
+        flex-direction: column;
+        width: 280px;
+        margin: 10px;
+      }
+      .product-info{
+        width: 100%;
+        margin: 4px;
+      }
+      img{
+      width: auto;
+      height: auto;
+      padding: 5px;
+      margin: 5px;
+    }
+    }
+
+  </style>
+</head>
+<body>
+  
+   <div class="container">
+    <div class="products"> 
+      <img src="images/Clothes.jpg">
+      <div class="product-info">
+        <h3>about this item</h3>
+        <ul>
+          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
+          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
+          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
+          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
+        </ul>
+        <h3>price: $300</h3>
+        <button>Buy</button>
+      </div>  
+    </div>
+
+    <div class="products"> 
+      <img src="images/clothes1.jpg">
+      <div class="product-info">
+        <h3>about this item</h3>
+        <ul>
+          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
+          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
+          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
+          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
+        </ul>
+        <h3>price: $300</h3>
+        <button>Buy</button>
+      </div>  
+    </div>
+        
+    <div class="products"> 
+      <img src="images/clothes2.jpg">
+      <div class="product-info">
+        <h3>about this item</h3>
+        <ul>
+          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
+          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
+          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
+          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
+        </ul>
+        <h3>price: $300</h3>
+        <button>Buy</button>
+      </div>  
+    </div>
+    
+    <div class="products"> 
+      <img src="images/clothes3.jpg">
+      <div class="product-info">
+        <h3>about this item</h3>
+        <ul>
+          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
+          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
+          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
+          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
+        </ul>
+        <h3>price: $300</h3>
+        <button>Buy</button>
+      </div>  
+    </div>  
+
+</body>
+</html>
