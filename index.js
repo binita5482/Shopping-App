@@ -20,13 +20,13 @@ const nextBtn = document.getElementById("next-btn")
 
 nextBtn.addEventListener("click", ()=> {
   products.scrollBy({
-    left: 265
+    left: 300
   })
 })
 
 prevBtn.addEventListener("click", ()=> {
   products.scrollBy({
-    left: -265
+    left: -300
   })
 })
 

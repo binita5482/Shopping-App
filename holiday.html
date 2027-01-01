@@ -12,40 +12,34 @@
     }
     body{
       color: black;
-      background-color: rgb(222, 222, 222);
+      background-color: rgb(190, 215, 198);
+    }
+    a{
+      margin: 20px;
     }
     .container{
-      display: flex;
-      flex-direction: column;
-      width: 95%;
-      max-width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
     }
-    .products{
-      display: flex;
-      background-color: rgb(157, 202, 193);
-      margin: 20px 40px;
-      width: 70%;
+    .products{    
+      flex-direction: column;
+      background-color: rgba(163, 163, 163, 0.669);
+      margin: 20px;
+      align-items: center;
+      max-width: 100%;
       padding: 10px;
     }
-    .product-info{
-      font-size: 1.2rem;
-      margin-left: 50px;
-    }
-    .product-info h3{
+    h1{
       margin: 10px 0;
     }
-    ul{
-      margin: 10px;
-      padding: 10px;
-    }
-    img{
+    .products img{
       width: 400px;
-      height: 400px;
+      height: 350px;
       padding: 5px;
-      margin: 10px;
+      margin: 5px;
     }
-    .product-info button{
-      width: 20%;
+    .products button{
+      width: 50%;
       font-size: 1.3rem;
       border: none;
       background-color: rgb(168, 78, 78);
@@ -57,93 +51,57 @@
     }
 
     @media(max-width: 700px){
-      .products{
-        display: flex;
-        flex-direction: column;
-        width: 280px;
-        margin: 10px;
+      .container{
+        grid-template-columns: 1fr;
+        width: 50%;
       }
-      .product-info{
-        width: 100%;
-        margin: 4px;
-      }
-      img{
-        width: auto;
-        height: auto;
+      .products img{
+        width: 300px;
+        height: 350px;
         padding: 5px;
         margin: 5px;
-      }
     }
+  }
   </style>
 </head>
 <body>
-  
-
-  <div class="container">
+  <a href="index.html"><img src="images/social.png" width="40px"></a>
+  <div class="container"> 
     <div class="products"> 
       <img src="images/shoes.jpg">
-      <div class="product-info">
-        <h3>about this item</h3>
-        <ul>
-          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
-          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
-          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
-          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
-          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
-        </ul>
-        <h3>price: $300</h3>
-        <button>Buy</button>
-      </div>  
+        <h1>price: <span style="text-decoration: line-through;">$300</span> $100 </h1>
+        <button>Buy</button> 
     </div>
 
     <div class="products"> 
       <img src="images/suvs.jpg">
-      <div class="product-info">
-        <h3>about this item</h3>
-        <ul>
-          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
-          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
-          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
-          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
-          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
-        </ul>
-        <h3>price: $300</h3>
-        <button>Buy</button>
-      </div>  
+      <h1>price: <span style="text-decoration: line-through;">$50000</span> $30000</h1>
+      <button>Buy</button>
     </div>
-    
-    
+     
     <div class="products"> 
       <img src="images/furniture2.jpg">
-      <div class="product-info">
-        <h3>about this item</h3>
-        <ul>
-          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
-          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
-          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
-          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
-          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
-        </ul>
-        <h3>price: $300</h3>
-        <button>Buy</button>
-      </div>  
+      <h1>price: <span style="text-decoration: line-through;">$4000</span> $3000</h1>
+      <button>Buy</button>
+    </div>
+
+    <div class="products"> 
+      <img src="images/furniture4.jpg">
+      <h1>price: <span style="text-decoration: line-through;">$4000</span> $3000</h1>
+      <button>Buy</button>
     </div>
     
     <div class="products"> 
       <img src="images/headphones.jpg">
-      <div class="product-info">
-        <h3>about this item</h3>
-        <ul>
-          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
-          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
-          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
-          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
-          <li>Lorem ipsum dolor sit amet consectetur adipisicing elit.</li>
-        </ul>
-        <h3>price: $300</h3>
-        <button>Buy</button>
-      </div>  
-    </div>  
+      <h1>price: <span style="text-decoration: line-through;">$400</span>$100</h1>
+      <button>Buy</button>
+    </div>
+    
+     <div class="products"> 
+      <img src="images/shoes.jpg">
+      <h1>price: <span style="text-decoration: line-through;">$400</span>$100</h1>
+      <button>Buy</button>
+    </div> 
 
 
   </div>  
